@@ -8,7 +8,7 @@ J'aime aussi expliquer. Sur mon site, je publie **COMPRENDRE**, une série de co
 
 #### 🎓 Ce que je publie
 
-| | Contenu |
+| Ressource | Contenu |
 |---|---|
 | [**COMPRENDRE · Microsoft Fabric**](https://paulinkenfack.com/cours/microsoft-fabric) | 35 épisodes, de OneLake à l'IA |
 | [**COMPRENDRE · Power BI**](https://paulinkenfack.com/cours/power-bi) | 32 épisodes, du modèle au DAX, de la performance au partage |
